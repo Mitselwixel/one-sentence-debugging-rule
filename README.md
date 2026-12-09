@@ -1,15 +1,13 @@
-# One-Sentence Debugging Rule
+# The One-Sentence Debugging Rule
 
-[![make.fun bounty](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
-[![rank](https://make.fun/badge/Mitselwixel/one-sentence-debugging-rule/rank.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
-[![reward](https://make.fun/badge/Mitselwixel/one-sentence-debugging-rule/reward.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+Entry ini adalah program Python yang menulis satu aturan debugging ringkas — trap nyata yang sering menjebak saat debugging beserta langkah konkret untuk menghindarinya — ke `entry.txt`.
 
-Entry for the make.fun bounty [The One-Sentence Debugging Rule](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed): a single debugging rule, in one sentence of at most 200 characters, naming a real trap and a concrete step you can use the same day.
+## Cara menjalankan lokal
 
-## Run
-
-```sh
+```bash
 python3 main.py
 ```
 
-This writes `entry.txt` containing the rule to the directory named by `MAKEFUN_OUTPUT_DIR` (or `/output` when that variable is unset).
+[![make.fun · u-makoyo-del-the-one-sentence-debugging-rule-b76110ed](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+[![rank](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/Mitselwixel/one-sentence-debugging-rule/rank.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+[![reward](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/Mitselwixel/one-sentence-debugging-rule/reward.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
